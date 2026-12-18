@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple guide to card ranks and blackjack values.">
+  <title>Card Values | The Card Table</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html">♠ The Card Table</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="card-values.html" aria-current="page">Card values</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small">
+      <div>
+        <p class="eyebrow">Quick reference</p>
+        <h1>Know your cards.</h1>
+        <p>These are the usual blackjack values. The exact rules depend on the game.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Rank by rank</p>
+      <h2>Card values at a glance</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rank</th><th>Blackjack value</th></tr></thead>
+          <tbody>
+            <tr><td>Ace</td><td>1 or 11</td></tr>
+            <tr><td>2–10</td><td>Shown number</td></tr>
+            <tr><td>Jack</td><td>10</td></tr>
+            <tr><td>Queen</td><td>10</td></tr>
+            <tr><td>King</td><td>10</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="checker" id="value-checker">
+      <p class="eyebrow">Try it yourself</p>
+      <h2>What's your card worth?</h2>
+      <form id="value-form">
+        <label for="card-rank">Choose a card rank</label>
+        <select id="card-rank" name="card-rank" required>
+          <option value="" selected disabled>Choose a rank</option>
+          <option value="ace">Ace</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+          <option value="9">9</option>
+          <option value="10">10</option>
+          <option value="jack">Jack</option>
+          <option value="queen">Queen</option>
+          <option value="king">King</option>
+        </select>
+        <button class="button" type="submit">Check value →</button>
+        <p id="value-result" role="status" aria-live="polite">Your answer will appear here.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>♠ The Card Table</p>
+    <a href="index.html">Back home →</a>
+  </footer>
+</body>
+</html>
